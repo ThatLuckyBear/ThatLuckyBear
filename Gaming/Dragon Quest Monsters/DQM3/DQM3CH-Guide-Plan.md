@@ -7,10 +7,15 @@ This is a list of resources and a truncated list of their contents that I consid
   - World Map with locations
   - Info about fast travel within those location (ship destinations for harbors and warps)
   - Route efficiency
-- Newcomer Guide
+- Newcomer Guide/Mechanics guide
     - spoiler free guide split into pre/post game
     - introductions of mechanics from all other guides with less depth to be digestable
-    - 
+        - Reformation
+        - Monster Collection
+        - Team Building
+        - Companions
+        - Orb Dungeons
+        - Cheese/exploits
 - Reformation/Monster Guide
     - Reform guide for the boss monsters that need specific heart plans
     - reform guide for newcomers
@@ -50,3 +55,4 @@ This is a list of resources and a truncated list of their contents that I consid
 - Companion Guide
 - Orb Dungeon Guide
 - Cheese Guide
+- Skills and Spells guide (explain every skill effect)
