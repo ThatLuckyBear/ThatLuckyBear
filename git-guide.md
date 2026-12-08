@@ -15,12 +15,16 @@ Tips and notes for using git through Linux to work offline.
      - shift + ZZ will save and exit commit message window
      - hjkl navigate like arrows if you need it 
      - ctrl+shift+c/v for copy paste access
+- putting in 'ENTER can enter a command prompt. If you're stuck and the screen is taking input with a ">" on the line press ctrl+C to exit
+- You can change directory (cd) into a directory with spaces by putting it in quotes starting with the text of the directory, not the /.
+    - Example: cd "/ThatLuckyBear/Gaming/Dragon Quest Monsters" ENTER
 
 ### Git tips 
 - use "-commit -a -m "[type message here]" to skip adding items to index and skip the message input window
 - use "git -diff" to see if your changes are being detected before you commit
 - If you forget to -m you can get out by pressing ESC > SHIFT+ZZ. Escape closes the typing to enable shortcuts and shift+ZZ saves and exits.
 - always pull before pushing "-git pull" and then "-git push"
+- Adding a new file requires you to target the specific file in the directory where it resides with "git add ." where . is the entire file path with extension of the file.
 
 ### Commands (Working)
 ensure you're in the correct directory if there's an issue.
