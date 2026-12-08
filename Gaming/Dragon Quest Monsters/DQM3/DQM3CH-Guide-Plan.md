@@ -7,14 +7,46 @@ This is a list of resources and a truncated list of their contents that I consid
   - World Map with locations
   - Info about fast travel within those location (ship destinations for harbors and warps)
   - Route efficiency
+- Newcomer Guide
+    - spoiler free guide split into pre/post game
+    - introductions of mechanics from all other guides with less depth to be digestable
+    - 
 - Reformation/Monster Guide
+    - Reform guide for the boss monsters that need specific heart plans
+    - reform guide for newcomers
+    - Info about how to reform SS monsters
+    - Info about collecting hearts and methods for getting them
+- Building up your team guide
+    - info on each skill and how to get/upgrade them
+    - how to build up stats
+        - minmaxing and strategies for stat manipulation
 - Companion Guide
   - Info about each class and what their skills do
   - Details about how loadouts work and companion combos
   - Where to get the best version of each companion
   - what is the best possible rank and for each class, limitations for each
+  - companion team suggestions
+  - How the randomized and story companions work
 - Orb Dungeon Guide
   - how specialty floors work
   - how choices work
   - what you might need and how to get each
-  - how special orbs work 
+  - how special orbs work
+  - how each orb relates to each monster pool
+  - how to get more orbs
+- Cheese Guide
+    - how to do things more easily with save scumming
+        - encounter manip
+        - world event manip
+        - orb dungeon floor manip
+    - info on how systems work like random and floor generation
+    - what changes and doesn't when doing things like save quitting and ditching/clearing dungeons
+ 
+## Progress List
+- Map
+- Newcomer Guide
+- Reform Guide
+- Team Building Guide
+- Companion Guide
+- Orb Dungeon Guide
+- Cheese Guide

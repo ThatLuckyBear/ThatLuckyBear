@@ -21,3 +21,8 @@ https://web.archive.org/web/20080918225854/http://h1.ripway.com/plattym3/Caravan
 Spirit Method:
 
 http://www.youtube.com/watch?v=Qb7uIXX8LTU
+
+
+### Stuff to test: 
+
+- can you use a stat boosting item to push a stat above 500 so it won't lower when you reform at a low level?
